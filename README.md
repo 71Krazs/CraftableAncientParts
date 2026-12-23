@@ -7,7 +7,7 @@ Adds a recipe for **one Ancient Civilization Part**:
 | Paldium Fragment | 20 |
 | Refined Ingot | 2 |
 
-The recipe has a workload of **1,000** and unlocks at level 19 for one
+The recipe has a workload of **1,000** and unlocks at level 13 for one
 Technology Point.
 
 The mod explicitly classifies Ancient Civilization Parts as a Rank 4 processing

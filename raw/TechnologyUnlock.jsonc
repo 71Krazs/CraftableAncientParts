@@ -8,7 +8,7 @@
       "RequireTechnology": "None",
       "RequireResearchId": "None",
       "IsBossTechnology": false,
-      "LevelCap": 19,
+      "LevelCap": 13,
       "Tier": 0,
       "Cost": 1,
       "UnlockItemRecipes": ["PalCrystal_Ex"],
